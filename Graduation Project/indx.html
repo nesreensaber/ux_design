@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YaQza | UX Case Study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient top"></div>
+  <div class="ambient bottom"></div>
+
+  <div class="shell">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="assets/yaqza-logo.png" alt="YaQza Logo">
+        <div>
+          <strong>YaQza</strong>
+          <small>CHECK · VERIFY · STAY SAFE</small>
+        </div>
+      </div>
+
+      <div class="nav-label" data-i="process">UX PROCESS</div>
+      <nav class="nav" id="nav"></nav>
+
+      <div class="side-bottom">
+        YAQZA · UX CASE STUDY
+        <br>
+        <span data-i="portfolio">Product design process</span>
+      </div>
+    </aside>
+
+    <main>
+      <div class="topbar">
+        <div class="crumb">
+          <span data-i="case">CASE STUDY</span> /
+          <b id="crumbTitle">Cover</b>
+        </div>
+
+        <div class="actions">
+          <button class="btn" id="langBtn">العربية</button>
+          <button class="btn" onclick="window.print()" data-i="print">
+            Export / Print
+          </button>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress" id="progress"></div>
+      </div>
+
+      <div id="pages"></div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
