@@ -153,16 +153,44 @@ portfolio:"Product design process",
 case:"CASE STUDY",
 print:"Export / Print",
 overview:"Project Overview",
-overviewSub:"THE PRODUCT",
-about:"YaQza is a digital safety application designed to help people check unfamiliar links, verify information, and stay safe online.",
+overviewSub:"THE IDEA BEHIND YAQZA",
+overviewTitle:"The Idea Behind YaQza",
+overviewTagline:"A safer digital experience starts with awareness.",
+story1:"As people increasingly rely on the internet for communication, shopping, and everyday transactions, they are becoming more exposed to digital scams. These threats often appear through fake links impersonating trusted websites or deceptive messages designed to manipulate users into sharing sensitive personal or financial information.",
+story2:"Despite the growing presence of these threats, many users lack the technical knowledge needed to distinguish between legitimate and suspicious content. This makes it difficult to know which links or messages can be trusted and when it is safer to stop and check.",
+story3:"This challenge inspired YaQza: an application designed to make digital protection more accessible and understandable. By analyzing suspicious links and messages, assessing their risk levels, and explaining the reasons behind each result, YaQza aims to help users recognize potential threats and make more informed decisions online.",
+discoveryTitle:"Project Discovery & Problem Definition",
+discoveryDesc:"Defining the challenge, understanding who we are designing for, and establishing what the product aims to achieve.",
 problem:"The Challenge",
-problemText:"Users receive links through messages, websites, and social media without always knowing whether they are safe.",
+problemText:"People receive suspicious links and deceptive messages through messaging apps, websites, and social media. These can look similar to legitimate content, making it difficult for users to recognize potential scams, especially without technical knowledge.",
 goal:"Project Goals",
-goalText:"Create a simple experience that helps users check links and understand their safety results.",
+goalItems:["Analyze suspicious links and messages.","Present risk levels in a clear and understandable way.","Explain the reasons behind each scan result.","Help users make more informed and safer online decisions."],
 audience:"Target Audience",
-audienceText:"Internet users who receive unfamiliar links and need a clearer way to verify them.",
+audienceText:"Everyday internet users who communicate, shop, and access digital services online. The project focuses on people who may receive unfamiliar links or messages and need a simple, understandable way to check them before interacting.",
 scope:"Project Scope",
-scopeText:"Link checking, safety results, and the complete user journey.",
+mvp:"CORE FEATURES · MVP",
+future:"FUTURE ENHANCEMENTS",
+mvpItems:["Link scanning and risk assessment.","Message scanning in Arabic and English.","Risk Score from 0 to 100.","Simple explanations behind scan results.","Scan history and user accounts.","Reporting suspicious content."],
+futureItems:["QR code scanning.","Direct link sharing with YaQza.","Security alerts and awareness tips.","Personal scan statistics."],
+
+researchTitle:"Understanding Our Users",
+researchDesc:"Before designing a solution, we needed to understand how people deal with suspicious links and messages, what makes them feel uncertain, and what kind of support they need.",
+researchIntro:"We conducted an online survey to explore users’ digital safety awareness, current behaviors, and expectations from a tool that helps them check suspicious content.",
+researchObjective:"Research Objective",
+objectiveItems:["Understand how users deal with unfamiliar links.","Explore users’ ability to recognize online scams.","Identify the difficulties users face when checking suspicious content."],
+researchMethod:"Research Method",
+methodItems:["Online questionnaire using Google Forms.","A combination of multiple-choice and open-ended questions.","Questions designed to collect both behavioral insights and personal experiences."],
+researchQuestions:"Research Questions",
+questionItems:["Have users previously received suspicious links or messages?","How do users react when they receive a link from an unknown source?","What makes it difficult to distinguish real links from fraudulent ones?","How confident are users in identifying online scams?","What would make users trust a link or message?","What kind of help would users expect from a link-checking application?"],
+researchResults:"Research Results",
+resultsIntro:"Survey responses will be analyzed to identify common behaviors, concerns, and user expectations.",
+participants:"Number of Participants",
+participantsValue:"To be added",
+resultsPlaceholder:"Add actual survey responses, charts, percentages, and key insights here.",
+surveyLabel:"ONLINE SURVEY · GOOGLE FORMS",
+questionCount:"07 QUESTIONS",
+researchNote:"Research findings will be added after collecting and analyzing responses.",
+
 purpose:"Why This Stage Matters",
 deliver:"Key Outputs",
 add:"PROJECT MATERIAL",
@@ -175,22 +203,51 @@ stage:"STAGE",
 of:"OF",
 note:"Use actual project evidence in this section."
 },
+
 ar: {
 process:"مراحل تجربة المستخدم",
 portfolio:"رحلة تصميم المنتج",
 case:"دراسة حالة",
 print:"طباعة / حفظ PDF",
 overview:"نبذة عن المشروع",
-overviewSub:"التطبيق",
-about:"يقظة هو تطبيق للأمان الرقمي يساعد المستخدمين على فحص الروابط غير المعروفة والتحقق من المعلومات والبقاء بأمان أثناء استخدام الإنترنت.",
+overviewSub:"الفكرة وراء يقظة",
+overviewTitle:"الفكرة وراء يقظة",
+overviewTagline:"تجربة رقمية أكثر أمانًا تبدأ بالوعي.",
+story1:"مع تزايد اعتمادنا على الإنترنت في التواصل والتسوق وإجراء المعاملات اليومية، أصبحنا أكثر عرضة لمحاولات الاحتيال الرقمي. وتظهر هذه التهديدات في صور مختلفة، مثل الروابط المزيفة التي تنتحل مواقع موثوقة، أو الرسائل الخادعة التي تحاول دفع المستخدم لمشاركة بياناته الشخصية أو المالية.",
+story2:"ورغم انتشار هذه التهديدات، لا يمتلك الكثير من المستخدمين المعرفة التقنية الكافية للتمييز بين المحتوى الحقيقي والمحتوى المشبوه. وهو ما يجعل تحديد الروابط والرسائل التي يمكن الوثوق بها أمرًا صعبًا، خاصة عندما لا تتوافر وسيلة بسيطة للتحقق منها.",
+story3:"من هنا جاءت فكرة يقظة؛ تطبيق يهدف إلى جعل الحماية الرقمية أكثر سهولة ووضوحًا. فمن خلال تحليل الروابط والرسائل المشبوهة، وتقييم مستوى خطورتها، وتوضيح الأسباب وراء كل نتيجة، تسعى يقظة إلى مساعدة المستخدم على فهم المخاطر المحتملة واتخاذ قرارات أكثر وعيًا وأمانًا أثناء استخدام الإنترنت.",
+discoveryTitle:"اكتشاف المشروع وتحديد المشكلة",
+discoveryDesc:"تحديد التحدي، وفهم المستخدم الذي نصمم من أجله، وتوضيح ما يسعى المشروع إلى تحقيقه.",
 problem:"التحدي",
-problemText:"يتلقى المستخدمون روابط عبر الرسائل والمواقع ومنصات التواصل دون معرفة مدى أمانها.",
+problemText:"يتلقى المستخدمون روابط ورسائل قد تكون احتيالية عبر تطبيقات المراسلة والمواقع ومنصات التواصل الاجتماعي. وقد تبدو هذه الرسائل والروابط مشابهة للمحتوى الحقيقي، مما يجعل اكتشاف محاولات الاحتيال أمرًا صعبًا، خاصة لمن لا يمتلكون معرفة تقنية كافية.",
 goal:"أهداف المشروع",
-goalText:"إنشاء تجربة بسيطة تساعد المستخدم على فحص الروابط وفهم نتائج الأمان.",
+goalItems:["تحليل الروابط والرسائل المشبوهة.","عرض مستوى الخطورة بطريقة واضحة وسهلة الفهم.","توضيح الأسباب وراء نتيجة كل عملية فحص.","مساعدة المستخدم على اتخاذ قرارات رقمية أكثر وعيًا وأمانًا."],
 audience:"الجمهور المستهدف",
-audienceText:"مستخدمو الإنترنت الذين يتلقون روابط غير معروفة ويحتاجون إلى طريقة أوضح للتحقق منها.",
+audienceText:"مستخدمو الإنترنت بشكل يومي، ممن يعتمدون عليه في التواصل والتسوق واستخدام الخدمات الرقمية. ويركز المشروع على الأشخاص الذين قد يتلقون روابط أو رسائل غير معروفة ويحتاجون إلى وسيلة بسيطة وواضحة للتحقق منها قبل التفاعل معها.",
 scope:"نطاق المشروع",
-scopeText:"فحص الروابط وعرض نتائج الأمان ورحلة المستخدم الكاملة.",
+mvp:"الخصائص الأساسية · النسخة الأولية",
+future:"تطويرات مستقبلية",
+mvpItems:["فحص الروابط وتقييم مستوى خطورتها.","فحص الرسائل باللغتين العربية والإنجليزية.","عرض درجة خطورة من 0 إلى 100.","توضيح أسباب نتائج الفحص بلغة بسيطة.","الاحتفاظ بسجل الفحوصات وحسابات المستخدمين.","إتاحة الإبلاغ عن المحتوى المشبوه."],
+futureItems:["فحص رموز QR.","مشاركة الروابط مباشرة مع يقظة لفحصها.","تنبيهات أمنية ونصائح توعوية.","إحصائيات شخصية لعمليات الفحص."],
+
+researchTitle:"فهم المستخدمين واحتياجاتهم",
+researchDesc:"قبل تصميم الحل، كان من الضروري فهم طريقة تعامل المستخدمين مع الروابط والرسائل المشبوهة، وما يثير قلقهم، ونوع المساعدة التي يحتاجون إليها.",
+researchIntro:"أجرينا استبيانًا إلكترونيًا للتعرف على مدى وعي المستخدمين بالأمان الرقمي، وسلوكهم عند التعامل مع المحتوى المشبوه، وتوقعاتهم من تطبيق يساعدهم على التحقق منه.",
+researchObjective:"هدف البحث",
+objectiveItems:["فهم طريقة تعامل المستخدمين مع الروابط غير المعروفة.","التعرف على مدى قدرتهم على اكتشاف محاولات الاحتيال الإلكتروني.","تحديد الصعوبات التي تواجههم عند التحقق من أمان المحتوى."],
+researchMethod:"منهجية البحث",
+methodItems:["استبيان إلكتروني باستخدام Google Forms.","مزيج من أسئلة الاختيار من متعدد والأسئلة المفتوحة.","أسئلة تهدف إلى جمع معلومات عن سلوك المستخدمين وتجاربهم الشخصية."],
+researchQuestions:"محاور البحث",
+questionItems:["هل سبق للمستخدمين استقبال روابط أو رسائل مشبوهة؟","كيف يتصرف المستخدم عند وصول رابط من مصدر غير معروف؟","ما الذي يصعّب التمييز بين الروابط الحقيقية والاحتيالية؟","إلى أي مدى يثق المستخدم في قدرته على اكتشاف الاحتيال؟","ما الذي يجعل المستخدم يثق في رابط أو رسالة؟","ما نوع المساعدة التي يتوقعها المستخدم من تطبيق لفحص الروابط؟"],
+researchResults:"نتائج البحث",
+resultsIntro:"سيتم تحليل إجابات الاستبيان لاكتشاف السلوكيات المتكررة والمخاوف واحتياجات المستخدمين.",
+participants:"عدد المشاركين",
+participantsValue:"يُضاف لاحقًا",
+resultsPlaceholder:"أضيفوا هنا نتائج الاستبيان الفعلية والرسوم البيانية والنسب المئوية وأهم الاستنتاجات.",
+surveyLabel:"استبيان إلكتروني · Google Forms",
+questionCount:"٧ أسئلة",
+researchNote:"ستُضاف نتائج البحث بعد جمع الإجابات وتحليلها.",
+
 purpose:"أهمية هذه المرحلة",
 deliver:"المخرجات الأساسية",
 add:"محتوى المشروع",
@@ -224,15 +281,10 @@ function buildNav() {
   const nav = $("#nav");
   nav.innerHTML = "";
 
-  const items = [
-    t("cover"),
-    t("overview"),
-    ...stages.map(stage => stage[lang])
-  ];
+  const items = [t("cover"), t("overview"), ...stages.map(stage => stage[lang])];
 
   items.forEach((name, index) => {
     const button = document.createElement("button");
-
     button.className = index === current ? "active" : "";
 
     button.innerHTML = `
@@ -245,27 +297,237 @@ function buildNav() {
   });
 }
 
-function card(icon, heading, body) {
-  return `
-    <article class="card">
-      <div class="icon">${icon}</div>
-      <h3>${heading}</h3>
-      <p>${body}</p>
-    </article>
-  `;
-}
-
 function footer() {
+  const lastPage = stages.length + 1;
+
   return `
     <div class="footer-nav">
-      <button class="btn" onclick="go(${current - 1})">
+      <button class="btn" onclick="go(${Math.max(0,current - 1)})" ${current === 0 ? "disabled" : ""}>
         ${t("prev")}
       </button>
 
-      <button class="btn primary" onclick="go(${current + 1})">
+      <button class="btn primary" onclick="go(${Math.min(lastPage,current + 1)})" ${current === lastPage ? "disabled" : ""}>
         ${t("next")}
       </button>
     </div>
+  `;
+}
+
+function renderOverview() {
+  return `
+    <section class="page active overview-page">
+      <div class="overview-story">
+        <div class="eyebrow">${t("overviewSub")}</div>
+        <h1><span class="gradient">${t("overviewTitle")}</span></h1>
+        <div class="overview-tagline">${t("overviewTagline")}</div>
+
+        <div class="story-copy">
+          <p>${t("story1")}</p>
+          <p>${t("story2")}</p>
+          <p>${t("story3")}</p>
+        </div>
+      </div>
+
+      <div class="overview-signoff">
+        <span>YAQZA · UX CASE STUDY</span>
+        <span>01 / PROJECT OVERVIEW</span>
+      </div>
+
+      ${footer()}
+    </section>
+  `;
+}
+
+function renderDiscovery() {
+  const goals = t("goalItems");
+  const mvpItems = t("mvpItems");
+  const futureItems = t("futureItems");
+
+  return `
+    <section class="page active discovery-page">
+      <div class="intro">
+        <div class="eyebrow">STAGE 01 · PROJECT FOUNDATION</div>
+        <h1>${t("discoveryTitle")}</h1>
+        <p>${t("discoveryDesc")}</p>
+      </div>
+
+      <div class="discovery-grid">
+        <article class="card discovery-card">
+          <div class="icon">⌕</div>
+          <h3>${t("problem")}</h3>
+          <p>${t("problemText")}</p>
+        </article>
+
+        <article class="card discovery-card">
+          <div class="icon">✦</div>
+          <h3>${t("goal")}</h3>
+          <ul>${goals.map(item => `<li>${item}</li>`).join("")}</ul>
+        </article>
+
+        <article class="card discovery-card">
+          <div class="icon">◎</div>
+          <h3>${t("audience")}</h3>
+          <p>${t("audienceText")}</p>
+        </article>
+
+        <article class="card discovery-card scope-card">
+          <div class="icon">▤</div>
+          <h3>${t("scope")}</h3>
+
+          <div class="scope-columns">
+            <div class="scope-group">
+              <span class="scope-label">${t("mvp")}</span>
+              <ul>${mvpItems.map(item => `<li>${item}</li>`).join("")}</ul>
+            </div>
+
+            <div class="scope-group future">
+              <span class="scope-label">${t("future")}</span>
+              <ul>${futureItems.map(item => `<li>${item}</li>`).join("")}</ul>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      ${footer()}
+    </section>
+  `;
+}
+
+function renderUserResearch() {
+  const objectives = t("objectiveItems");
+  const methods = t("methodItems");
+  const questions = t("questionItems");
+
+  return `
+    <section class="page active research-page">
+      <div class="intro">
+        <div class="eyebrow">STAGE 02 · USER UNDERSTANDING</div>
+        <h1>${t("researchTitle")}</h1>
+        <p>${t("researchDesc")}</p>
+      </div>
+
+      <div class="research-intro">
+        <div class="research-intro-icon">◎</div>
+        <div>
+          <span class="research-kicker">${t("surveyLabel")}</span>
+          <p>${t("researchIntro")}</p>
+        </div>
+      </div>
+
+      <div class="research-grid">
+        <article class="card research-card">
+          <div class="icon">⌕</div>
+          <h3>01 · ${t("researchObjective")}</h3>
+          <ul>${objectives.map(item => `<li>${item}</li>`).join("")}</ul>
+        </article>
+
+        <article class="card research-card">
+          <div class="icon">▤</div>
+          <h3>02 · ${t("researchMethod")}</h3>
+          <ul>${methods.map(item => `<li>${item}</li>`).join("")}</ul>
+        </article>
+
+        <article class="card research-card research-questions">
+          <div class="icon">?</div>
+          <h3>03 · ${t("researchQuestions")}</h3>
+
+          <div class="research-question-list">
+            ${questions.map((item, index) => `
+              <div class="research-question">
+                <span>${String(index + 1).padStart(2,"0")}</span>
+                <p>${item}</p>
+              </div>
+            `).join("")}
+          </div>
+        </article>
+
+        <article class="card research-card research-results">
+          <div class="results-heading">
+            <div>
+              <div class="icon">▥</div>
+              <h3>04 · ${t("researchResults")}</h3>
+            </div>
+            <span class="results-count">${t("questionCount")}</span>
+          </div>
+
+          <p>${t("resultsIntro")}</p>
+
+          <div class="participants-box">
+            <span>${t("participants")}</span>
+            <strong>${t("participantsValue")}</strong>
+          </div>
+
+          <div class="research-results-placeholder">
+            <div class="results-visual">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <strong>${t("resultsPlaceholder")}</strong>
+            <small>${t("researchNote")}</small>
+          </div>
+        </article>
+      </div>
+
+      ${footer()}
+    </section>
+  `;
+}
+
+function renderStage(stage) {
+  const description = lang === "en" ? stage.descEn : stage.descAr;
+  const purpose = lang === "en" ? stage.purposeEn : stage.purposeAr;
+  const deliverables = lang === "en" ? stage.deliverEn : stage.deliverAr;
+  const prompt = lang === "en" ? stage.promptEn : stage.promptAr;
+  const stageNumber = current - 1;
+
+  return `
+    <section class="page active">
+      <div class="intro">
+        <div class="eyebrow">
+          ${t("stage")} ${String(stageNumber).padStart(2,"0")} ${t("of")} ${stages.length}
+        </div>
+        <h1>${stage[lang]}</h1>
+        <p>${description}</p>
+      </div>
+
+      <div class="grid">
+        <article class="card wide">
+          <div class="icon">✧</div>
+          <h3>${t("purpose")}</h3>
+          <p>${purpose}</p>
+        </article>
+
+        <article class="card wide">
+          <div class="section-head">
+            <h3>${t("deliver")}</h3>
+            <span>${String(deliverables.length).padStart(2,"0")} ITEMS</span>
+          </div>
+
+          <div class="step-list">
+            ${deliverables.map((item, index) => `
+              <div class="step">
+                <b>${String(index + 1).padStart(2,"0")}</b>
+                <p>${item}</p>
+              </div>
+            `).join("")}
+          </div>
+        </article>
+      </div>
+
+      <div class="section-head">
+        <h3>${t("add")}</h3>
+        <span>YAQZA / UX</span>
+      </div>
+
+      <div class="placeholder">
+        <div>
+          <strong>${prompt}</strong>
+          <br><br>
+          ${t("note")}
+        </div>
+      </div>
+
+      ${footer()}
+    </section>
   `;
 }
 
@@ -277,211 +539,54 @@ function render() {
     element.textContent = t(element.dataset.i);
   });
 
-  $("#langBtn").textContent =
-    lang === "en" ? "العربية" : "English";
-
+  $("#langBtn").textContent = lang === "en" ? "العربية" : "English";
   $("#crumbTitle").textContent = title(current);
 
-  $("#progress").style.width = (current / 14 * 100) + "%";
+  const lastPage = stages.length + 1;
+  $("#progress").style.width = (current / lastPage * 100) + "%";
 
   const pages = $("#pages");
-  pages.innerHTML = "";
-
-  /* COVER PAGE */
 
   if (current === 0) {
     pages.innerHTML = `
       <section class="page active hero">
+        <img class="hero-logo" src="assets/yaqza-logo.png" alt="YaQza Logo">
 
-        <img
-          class="hero-logo"
-          src="assets/yaqza-logo.png"
-          alt="YaQza Logo"
-        >
-
-        <h1>
-          <span class="gradient">YaQza</span>
-        </h1>
+        <h1><span class="gradient">YaQza</span></h1>
 
         <div class="tagline">
-          Check <span>•</span>
-          Verify <span>•</span>
-          Stay Safe
+          Check <span>•</span> Verify <span>•</span> Stay Safe
         </div>
 
-        <div class="hero-note">
-          ${t("start").toUpperCase()}
-        </div>
+        <div class="hero-note">${t("start").toUpperCase()}</div>
 
-        <div class="footer-nav"
-             style="border:0;justify-content:center">
-
-          <button class="btn primary" onclick="go(1)">
-            ${t("next")}
-          </button>
-
+        <div class="footer-nav" style="border:0;justify-content:center">
+          <button class="btn primary" onclick="go(1)">${t("next")}</button>
         </div>
       </section>
     `;
-  }
-
-  /* PROJECT OVERVIEW */
-
-  else if (current === 1) {
-    pages.innerHTML = `
-      <section class="page active">
-
-        <div class="intro">
-          <div class="eyebrow">${t("overviewSub")}</div>
-
-          <h1>
-            ${t("overview")}<br>
-            <span class="gradient">YaQza</span>
-          </h1>
-
-          <p>${t("about")}</p>
-        </div>
-
-        <div class="grid">
-
-          ${card("⌕", t("problem"), t("problemText"))}
-
-          ${card("✦", t("goal"), t("goalText"))}
-
-          ${card("◎", t("audience"), t("audienceText"))}
-
-          ${card("▤", t("scope"), t("scopeText"))}
-
-        </div>
-
-        <div class="placeholder">
-          ${t("addText")}
-        </div>
-
-        ${footer()}
-
-      </section>
-    `;
-  }
-
-  /* UX STAGES */
-
-  else {
+  } else if (current === 1) {
+    pages.innerHTML = renderOverview();
+  } else if (current === 2) {
+    pages.innerHTML = renderDiscovery();
+  } else if (current === 3) {
+    pages.innerHTML = renderUserResearch();
+  } else {
     const stage = stages[current - 2];
-
-    const description =
-      lang === "en" ? stage.descEn : stage.descAr;
-
-    const purpose =
-      lang === "en" ? stage.purposeEn : stage.purposeAr;
-
-    const deliverables =
-      lang === "en" ? stage.deliverEn : stage.deliverAr;
-
-    const prompt =
-      lang === "en" ? stage.promptEn : stage.promptAr;
-
-    pages.innerHTML = `
-      <section class="page active">
-
-        <div class="intro">
-
-          <div class="eyebrow">
-            ${t("stage")}
-            ${String(current - 1).padStart(2,"0")}
-            ${t("of")} 13
-          </div>
-
-          <h1>${stage[lang]}</h1>
-
-          <p>${description}</p>
-
-        </div>
-
-        <div class="grid">
-
-          <article class="card wide">
-
-            <div class="icon">✧</div>
-
-            <h3>${t("purpose")}</h3>
-
-            <p>${purpose}</p>
-
-          </article>
-
-          <article class="card wide">
-
-            <div class="section-head">
-
-              <h3>${t("deliver")}</h3>
-
-              <span>
-                ${String(deliverables.length).padStart(2,"0")}
-                ITEMS
-              </span>
-
-            </div>
-
-            <div class="step-list">
-
-              ${deliverables.map((item, index) => `
-                <div class="step">
-
-                  <b>
-                    ${String(index + 1).padStart(2,"0")}
-                  </b>
-
-                  <p>${item}</p>
-
-                </div>
-              `).join("")}
-
-            </div>
-
-          </article>
-
-        </div>
-
-        <div class="section-head">
-
-          <h3>${t("add")}</h3>
-
-          <span>YAQZA / UX</span>
-
-        </div>
-
-        <div class="placeholder">
-
-          <div>
-            <strong>${prompt}</strong>
-            <br><br>
-            ${t("note")}
-          </div>
-
-        </div>
-
-        ${footer()}
-
-      </section>
-    `;
+    pages.innerHTML = renderStage(stage);
   }
 
   buildNav();
 }
-
-/* LANGUAGE SWITCH */
 
 $("#langBtn").onclick = () => {
   lang = lang === "en" ? "ar" : "en";
   render();
 };
 
-/* PAGE NAVIGATION */
-
 function go(index) {
-  current = Math.max(0, Math.min(14, index));
-
+  const lastPage = stages.length + 1;
+  current = Math.max(0, Math.min(lastPage, index));
   render();
 
   window.scrollTo({
@@ -489,7 +594,5 @@ function go(index) {
     behavior: "smooth"
   });
 }
-
-/* INITIALIZE WEBSITE */
 
 render();
