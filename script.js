@@ -1,4 +1,3 @@
-
 const stages = [
 {
 en:"Project Discovery & Problem Definition",
@@ -191,6 +190,52 @@ surveyLabel:"ONLINE SURVEY · GOOGLE FORMS",
 questionCount:"07 QUESTIONS",
 researchNote:"Research findings will be added after collecting and analyzing responses.",
 
+competitorTitle:"Understanding the Competitive Landscape",
+competitorDesc:"We reviewed existing tools that help users identify unsafe websites and suspicious links, focusing on their features, feedback, and overall user experience.",
+competitorIntro:"The selected tools approach online safety in different ways: browser-level warnings, website reputation ratings, and multi-engine URL analysis.",
+competitorLabel:"COMPETITOR REVIEW",
+googleName:"Google Safe Browsing",
+googleType:"Browser safety & website status",
+googleDesc:"Helps identify dangerous websites and displays warnings before users visit sites known to be unsafe. Its Site Status tool also allows users to check a website's current safety status.",
+googleStrength:"Integrated protection across Google products and clear safety warnings.",
+googleWeakness:"The experience is mainly focused on website safety and browser protection rather than a dedicated, all-in-one user scanning journey.",
+nortonName:"Norton Safe Web",
+nortonType:"Website reputation & risk ratings",
+nortonDesc:"Analyzes websites and provides safety ratings to help users understand whether a website may contain malware, phishing, or other online threats.",
+nortonStrength:"Clear website ratings and safety information that help users make a decision.",
+nortonWeakness:"The experience is centered on website ratings and browser protection, while deeper security tools may require using Norton's wider products.",
+virusName:"VirusTotal",
+virusType:"Multi-engine URL & file analysis",
+virusDesc:"Allows users to submit URLs and files for analysis using multiple security scanners, then displays the detection results and technical details.",
+virusStrength:"Detailed results from multiple security vendors and useful technical information.",
+virusWeakness:"The amount of technical information can feel complex for users who are not familiar with cybersecurity.",
+strengthsLabel:"STRENGTHS",
+weaknessesLabel:"UX OBSERVATION",
+visitService:"VISIT OFFICIAL WEBSITE",
+comparisonTitle:"Feature Comparison",
+comparisonDesc:"A high-level comparison of the main capabilities relevant to YaQza. Availability may vary by product version and platform.",
+featureLabel:"FEATURE",
+googleLabel:"GOOGLE",
+nortonLabel:"NORTON",
+virusLabel:"VIRUSTOTAL",
+urlFeature:"Website / URL checking",
+messageFeature:"Suspicious message analysis",
+explanationFeature:"Explaining scan results",
+detailFeature:"Detailed technical results",
+multiEngineFeature:"Multiple security engines",
+browserFeature:"Browser-level protection",
+yes:"Available",
+partial:"Limited / Depends on product",
+no:"Not a core feature",
+comparisonNote:"This comparison is based on publicly described features and is intended for UX analysis, not a security performance test.",
+opportunityTitle:"What Can YaQza Do Differently?",
+opportunityDesc:"The comparison highlights opportunities to create a more approachable and understandable experience for everyday users.",
+opportunityItems:["Bring link and message checking together in one simple experience.","Present a clear risk score with an easy-to-understand visual hierarchy.","Explain why content may be suspicious using simple language.","Make scan history easy to access and review.","Design the experience around Arabic and English users."],
+takeawayTitle:"Key Design Direction",
+takeawayText:"YaQza can focus on turning complex security information into clear, actionable guidance — helping users understand a potential risk before deciding what to do next.",
+imageCaption:"Example of the service interface",
+sourceNote:"Interface screenshots are illustrative examples. Product interfaces and features may change over time.",
+
 purpose:"Why This Stage Matters",
 deliver:"Key Outputs",
 add:"PROJECT MATERIAL",
@@ -247,6 +292,52 @@ resultsPlaceholder:"أضيفوا هنا نتائج الاستبيان الفعل
 surveyLabel:"استبيان إلكتروني · Google Forms",
 questionCount:"٧ أسئلة",
 researchNote:"ستُضاف نتائج البحث بعد جمع الإجابات وتحليلها.",
+
+competitorTitle:"دراسة المشهد التنافسي",
+competitorDesc:"راجعنا مجموعة من الأدوات التي تساعد المستخدمين على اكتشاف المواقع غير الآمنة والروابط المشبوهة، مع التركيز على الخصائص وطريقة عرض النتائج وتجربة الاستخدام.",
+competitorIntro:"تختلف طريقة عمل هذه الخدمات؛ فبعضها يقدم تحذيرات أثناء التصفح، وبعضها يعرض تقييمًا لأمان المواقع، بينما يعتمد بعضها على تحليل الروابط باستخدام عدة محركات أمنية.",
+competitorLabel:"تحليل المنافسين",
+googleName:"Google Safe Browsing",
+googleType:"حماية التصفح وفحص حالة المواقع",
+googleDesc:"يساعد على اكتشاف المواقع الخطرة وعرض تحذيرات قبل زيارة المواقع المعروفة بأنها غير آمنة، كما تتيح أداة Site Status التحقق من حالة أمان موقع معين.",
+googleStrength:"حماية مدمجة ضمن منتجات Google وتحذيرات واضحة عند اكتشاف مواقع خطرة.",
+googleWeakness:"يركز بشكل أساسي على أمان المواقع وحماية التصفح، وليس على تقديم رحلة فحص متكاملة ومستقلة للمستخدم.",
+nortonName:"Norton Safe Web",
+nortonType:"تقييم سمعة المواقع ومستوى الخطورة",
+nortonDesc:"يحلل المواقع ويقدم تقييمات للأمان لمساعدة المستخدم على معرفة ما إذا كان الموقع قد يحتوي على برمجيات ضارة أو محاولات تصيد أو تهديدات أخرى.",
+nortonStrength:"يعرض تقييمًا واضحًا للموقع ومعلومات تساعد المستخدم على اتخاذ قرار.",
+nortonWeakness:"تعتمد التجربة بشكل أساسي على تقييم المواقع وحماية التصفح، بينما قد تتطلب بعض الأدوات الأوسع استخدام منتجات Norton الأخرى.",
+virusName:"VirusTotal",
+virusType:"تحليل الروابط والملفات بمحركات متعددة",
+virusDesc:"يتيح للمستخدم إرسال الروابط والملفات لتحليلها باستخدام عدة محركات أمنية، ثم يعرض نتائج الكشف والتفاصيل التقنية.",
+virusStrength:"نتائج تفصيلية من عدة جهات أمنية ومعلومات تقنية واسعة.",
+virusWeakness:"قد تبدو كمية المعلومات والتفاصيل التقنية معقدة للمستخدم غير المتخصص في الأمن السيبراني.",
+strengthsLabel:"نقاط القوة",
+weaknessesLabel:"ملاحظة على تجربة الاستخدام",
+visitService:"زيارة الموقع الرسمي",
+comparisonTitle:"مقارنة الخصائص",
+comparisonDesc:"مقارنة عامة لأهم الخصائص المرتبطة بفكرة يقظة. قد يختلف توافر بعض الخصائص حسب إصدار المنتج والمنصة المستخدمة.",
+featureLabel:"الخاصية",
+googleLabel:"GOOGLE",
+nortonLabel:"NORTON",
+virusLabel:"VIRUSTOTAL",
+urlFeature:"فحص المواقع والروابط",
+messageFeature:"تحليل الرسائل المشبوهة",
+explanationFeature:"توضيح نتائج الفحص",
+detailFeature:"تفاصيل تقنية للنتائج",
+multiEngineFeature:"استخدام عدة محركات أمنية",
+browserFeature:"الحماية أثناء التصفح",
+yes:"متاح",
+partial:"محدود / حسب المنتج",
+no:"ليس خاصية أساسية",
+comparisonNote:"تعتمد هذه المقارنة على الخصائص المعلنة للخدمات، وهي مخصصة لتحليل تجربة المستخدم وليست اختبارًا للأداء الأمني.",
+opportunityTitle:"كيف يمكن أن تقدم يقظة تجربة مختلفة؟",
+opportunityDesc:"توضح المقارنة مجموعة من الفرص التي يمكن الاستفادة منها لتقديم تجربة أبسط وأكثر وضوحًا للمستخدم العادي.",
+opportunityItems:["الجمع بين فحص الروابط والرسائل في تجربة واحدة بسيطة.","عرض درجة خطورة واضحة وسهلة الفهم بصريًا.","شرح أسباب الاشتباه بلغة بسيطة ومباشرة.","تسهيل الوصول إلى سجل الفحوصات ومراجعته.","تصميم تجربة تراعي المستخدمين باللغتين العربية والإنجليزية."],
+takeawayTitle:"التوجه التصميمي المستخلص",
+takeawayText:"يمكن أن تركز يقظة على تحويل المعلومات الأمنية المعقدة إلى إرشادات واضحة وقابلة للفهم، لمساعدة المستخدم على إدراك المخاطر المحتملة قبل اتخاذ قراره.",
+imageCaption:"مثال على واجهة الخدمة",
+sourceNote:"الصور المعروضة أمثلة توضيحية لواجهات وتقارير الفحص، وقد تتغير واجهات الخدمات وخصائصها بمرور الوقت.",
 
 purpose:"أهمية هذه المرحلة",
 deliver:"المخرجات الأساسية",
@@ -472,6 +563,174 @@ function renderUserResearch() {
   `;
 }
 
+function renderCompetitorAnalysis() {
+  const competitors = [
+    {
+      name: t("googleName"),
+      type: t("googleType"),
+      description: t("googleDesc"),
+      strength: t("googleStrength"),
+      weakness: t("googleWeakness"),
+      image: "https://user-images.githubusercontent.com/16635441/36026690-7d5a1b64-0d98-11e8-8b41-c23ebfce17b6.png",
+      alt: "Google Safe Browsing site status screenshot",
+      url: "https://safebrowsing.google.com/"
+    },
+    {
+      name: t("nortonName"),
+      type: t("nortonType"),
+      description: t("nortonDesc"),
+      strength: t("nortonStrength"),
+      weakness: t("nortonWeakness"),
+      image: "https://technocript.com/wp-content/uploads/2022/08/NortonSafeWeb_CautionWebsite.jpg",
+      alt: "Norton Safe Web report screenshot",
+      url: "https://us.norton.com/feature/safe-web"
+    },
+    {
+      name: t("virusName"),
+      type: t("virusType"),
+      description: t("virusDesc"),
+      strength: t("virusStrength"),
+      weakness: t("virusWeakness"),
+      image: "https://cdn-ak.f.st-hatena.com/images/fotolife/I/IwaoMICS/20231218/20231218100650.png",
+      alt: "VirusTotal URL analysis screenshot",
+      url: "https://www.virustotal.com/"
+    }
+  ];
+
+  const features = [
+    { name: t("urlFeature"), values: ["yes", "yes", "yes"] },
+    { name: t("messageFeature"), values: ["no", "partial", "no"] },
+    { name: t("explanationFeature"), values: ["partial", "yes", "yes"] },
+    { name: t("detailFeature"), values: ["partial", "partial", "yes"] },
+    { name: t("multiEngineFeature"), values: ["no", "no", "yes"] },
+    { name: t("browserFeature"), values: ["yes", "yes", "partial"] }
+  ];
+
+  function status(value) {
+    const labels = {
+      yes: t("yes"),
+      partial: t("partial"),
+      no: t("no")
+    };
+
+    return `<span class="comparison-status ${value}">${labels[value]}</span>`;
+  }
+
+  return `
+    <section class="page active competitor-page">
+      <div class="intro">
+        <div class="eyebrow">STAGE 03 · COMPETITIVE LANDSCAPE</div>
+        <h1>${t("competitorTitle")}</h1>
+        <p>${t("competitorDesc")}</p>
+      </div>
+
+      <div class="competitor-intro">
+        <div class="competitor-intro-mark">↗</div>
+        <div>
+          <span class="competitor-kicker">${t("competitorLabel")}</span>
+          <p>${t("competitorIntro")}</p>
+        </div>
+      </div>
+
+      <div class="competitor-cards">
+        ${competitors.map((item, index) => `
+          <article class="card competitor-card">
+            <div class="competitor-image-wrap">
+              <img
+                src="${item.image}"
+                alt="${item.alt}"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('image-failed'); this.style.display='none';"
+              >
+              <span class="image-index">0${index + 1}</span>
+            </div>
+
+            <div class="competitor-card-content">
+              <span class="competitor-type">${item.type}</span>
+              <h3>${item.name}</h3>
+              <p>${item.description}</p>
+
+              <div class="competitor-insight positive">
+                <span class="insight-label">${t("strengthsLabel")}</span>
+                <p>${item.strength}</p>
+              </div>
+
+              <div class="competitor-insight">
+                <span class="insight-label">${t("weaknessesLabel")}</span>
+                <p>${item.weakness}</p>
+              </div>
+
+              <a class="competitor-link" href="${item.url}" target="_blank" rel="noopener noreferrer">
+                ${t("visitService")} <span>↗</span>
+              </a>
+            </div>
+          </article>
+        `).join("")}
+      </div>
+
+      <div class="competitor-section-heading">
+        <div>
+          <span class="competitor-kicker">01 / COMPARISON</span>
+          <h2>${t("comparisonTitle")}</h2>
+          <p>${t("comparisonDesc")}</p>
+        </div>
+      </div>
+
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>${t("featureLabel")}</th>
+              <th>${t("googleLabel")}</th>
+              <th>${t("nortonLabel")}</th>
+              <th>${t("virusLabel")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${features.map(feature => `
+              <tr>
+                <th>${feature.name}</th>
+                ${feature.values.map(value => `<td>${status(value)}</td>`).join("")}
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+
+      <p class="comparison-note">${t("comparisonNote")}</p>
+
+      <div class="opportunity-section">
+        <div class="opportunity-heading">
+          <span class="competitor-kicker">02 / DESIGN OPPORTUNITIES</span>
+          <h2>${t("opportunityTitle")}</h2>
+          <p>${t("opportunityDesc")}</p>
+        </div>
+
+        <div class="opportunity-grid">
+          ${t("opportunityItems").map((item, index) => `
+            <div class="opportunity-item">
+              <span>${String(index + 1).padStart(2,"0")}</span>
+              <p>${item}</p>
+            </div>
+          `).join("")}
+        </div>
+      </div>
+
+      <div class="competitor-takeaway">
+        <div class="takeaway-icon">✦</div>
+        <div>
+          <span class="competitor-kicker">${t("takeawayTitle")}</span>
+          <p>${t("takeawayText")}</p>
+        </div>
+      </div>
+
+      <p class="competitor-source-note">${t("sourceNote")}</p>
+
+      ${footer()}
+    </section>
+  `;
+}
+
 function renderStage(stage) {
   const description = lang === "en" ? stage.descEn : stage.descAr;
   const purpose = lang === "en" ? stage.purposeEn : stage.purposeAr;
@@ -571,6 +830,8 @@ function render() {
     pages.innerHTML = renderDiscovery();
   } else if (current === 3) {
     pages.innerHTML = renderUserResearch();
+  } else if (current === 4) {
+    pages.innerHTML = renderCompetitorAnalysis();
   } else {
     const stage = stages[current - 2];
     pages.innerHTML = renderStage(stage);
