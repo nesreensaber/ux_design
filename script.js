@@ -106,42 +106,6 @@ deliverEn:["Screen layouts","Content hierarchy","Navigation elements","Screen an
 deliverAr:["تخطيطات الشاشات","ترتيب المحتوى","عناصر التنقل","ملاحظات الشاشات"],
 promptEn:"Add your low-detail wireframe screens.",
 promptAr:"أضيفوا صور الـ Wireframes الأولية."
-},
-{
-en:"Low-Fidelity Prototype",
-ar:"النموذج الأولي منخفض الدقة",
-descEn:"Connect wireframes to create a simple interactive prototype.",
-descAr:"ربط الـ Wireframes لإنشاء نموذج أولي تفاعلي بسيط.",
-purposeEn:"Test basic navigation and interactions before detailed design.",
-purposeAr:"اختبار التنقل والتفاعلات الأساسية قبل التصميم التفصيلي.",
-deliverEn:["Connected screens","Basic interactions","Prototype link","Navigation testing"],
-deliverAr:["ربط الشاشات","التفاعلات الأساسية","رابط النموذج الأولي","اختبار التنقل"],
-promptEn:"Add your clickable prototype and screenshots.",
-promptAr:"أضيفوا النموذج الأولي القابل للتفاعل وصوره."
-},
-{
-en:"Usability Testing",
-ar:"اختبار قابلية الاستخدام",
-descEn:"Test the prototype with users and observe their experience.",
-descAr:"اختبار النموذج الأولي مع المستخدمين وملاحظة تجربتهم.",
-purposeEn:"Discover usability problems and understand how users interact with the design.",
-purposeAr:"اكتشاف مشكلات الاستخدام وفهم تفاعل المستخدمين مع التصميم.",
-deliverEn:["Testing objectives","Test scenarios","User feedback","Observed problems"],
-deliverAr:["أهداف الاختبار","سيناريوهات الاختبار","آراء المستخدمين","المشكلات الملحوظة"],
-promptEn:"Add your actual usability testing results.",
-promptAr:"أضيفوا نتائج اختبار قابلية الاستخدام الفعلية."
-},
-{
-en:"UX Iteration",
-ar:"تحسين تجربة المستخدم",
-descEn:"Improve the design based on usability testing results.",
-descAr:"تحسين التصميم بناءً على نتائج اختبار قابلية الاستخدام.",
-purposeEn:"Turn user feedback into practical design improvements.",
-purposeAr:"تحويل ملاحظات المستخدمين إلى تحسينات فعلية في التصميم.",
-deliverEn:["Identified issues","Design improvements","Before and after screens","Final changes"],
-deliverAr:["المشكلات المكتشفة","تحسينات التصميم","الشاشات قبل وبعد","التعديلات النهائية"],
-promptEn:"Show the design before and after improvements.",
-promptAr:"اعرضوا التصميم قبل التحسين وبعده."
 }
 ];
 
